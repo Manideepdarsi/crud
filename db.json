@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "101",
+      "name": "manideep Darsi",
+      "age": 22,
+      "gender": "male"
+    },
+    {
+      "id": "102",
+      "name": "maheswari",
+      "age": "24",
+      "gender": "female"
+    },
+    {
+      "id": "103",
+      "name": "deepa",
+      "age": 21,
+      "gender": "female"
+    },
+    {
+      "id": "104",
+      "name": "manikanta",
+      "age": 24,
+      "gender": "male"
+    },
+    {
+      "id": "4185",
+      "name": "DarsiManideep",
+      "age": "26",
+      "gender": "male"
+    },
+    {
+      "id": "7a6d",
+      "name": "gopinadh",
+      "age": "22",
+      "gender": "male"
+    }
+  ]
+}
